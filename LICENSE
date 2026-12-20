@@ -1,0 +1,286 @@
+Model Reciprocity License 1.0.0
+MRL-1.0.0
+
+1. Scope
+
+"Work" means the software and accompanying documentation released by a rights
+holder under this License. When placed at the root of a project, this License
+covers all parts the publisher may license and for which no other license is
+specified. Each rights holder grants rights only to the extent authorized.
+Existing licenses for third-party material remain in force. "You" means the
+person or organization exercising rights under this License.
+
+2. Software grant
+
+Subject to this License, each rights holder grants you a worldwide,
+nonexclusive, royalty-free copyright license for the term of those rights to
+use, run, study, copy, modify, merge, publish, distribute, sublicense and sell
+the Work and modified versions for any purpose. This grant is irrevocable except
+under Section 8.
+
+When distributing the Work or a substantial part of it, include the existing
+copyright notices and this entire License. You may set separate terms for your
+additions and combined products, but may neither restrict recipients' rights in
+the Work under this License nor sublicense away its training conditions.
+Distributing software that contains the Work does not by itself require you to
+disclose that software's source code.
+
+2.1 Continuity and reservation of rights
+
+The conditions on protected parts of the Work survive copying, forking,
+migration, renaming, rewriting, mixing, and changes of repository or license
+labels. Assignment, sublicensing or business succession cannot enlarge the
+original grant. Independent material is not covered merely by being stored or
+distributed alongside the Work.
+
+To the extent rights holders may reserve such rights, they expressly reserve
+text and data mining rights for the uses in Section 3, including rights
+reservable under Article 4(3) of Directive (EU) 2019/790 and its implementing
+laws. This reservation does not preclude those activities under this License or
+affect Section 9. A user's submission of the Work to a tool or service does not
+by itself give the provider a separate license to retain or use it for training.
+
+3. Training permission and covered models
+
+3.1 Conditions
+
+When you rely on this License to copy, extract or adapt protected expression in
+the Work for the processes below, that permission is conditional on this section
+and Sections 4 through 7. Collection without actual use in those processes does
+not bring any model within scope. Weight delivery is triggered only by external
+provision under Section 4.
+
+3.2 Direct training and intermediate transformations
+
+(a) A model is covered when that expression is used directly as examples or
+learning signals in its pretraining, continued training, fine-tuning,
+reinforcement learning or other parameter optimization.
+
+(b) A model is also covered when the Work is transformed by people, programs or
+one or more models to construct, augment or substitute for training examples and
+the results are actually used to train that model. Transformations include
+tokenization, translation, code rewriting, structural or control-flow changes,
+and generation of pseudocode, functional descriptions, questions and answers,
+tests or other synthetic examples. Where the initial licensed use and subsequent
+use of the results are part of the same training plan, this clause applies even
+if the final dataset omits the original text or identifiers or contains only
+regenerated code. A pre-existing model merely performing the transformation is
+not covered on that account.
+
+3.3 Evaluation and distillation
+
+In evaluation, benchmarking or distillation, a model is covered by reason of
+that activity only if protected expression in the Work or transformed examples
+described in Section 3.2 are actually used as training examples or learning
+signals to update that model's parameters. Merely using evaluation results to
+compare, rank, accept or select models does not trigger reciprocity. Training a
+student on a teacher's outputs does not automatically cover the student solely
+because the teacher is covered. Each stage must independently meet the
+conditions above. Section 3.4 continues to apply to actual retention of
+parameters from a Covered Model.
+
+3.4 Model continuity
+
+A "Covered Model" is a model identified under Section 3.2 or 3.3 or a version
+retaining all or a substantial part of the parameters created or updated by that
+training. Assess retention against those parameters, including updates encoded
+as deltas or merged into other weights. This test applies after copying,
+merging, fine-tuning, pruning, quantization or other changes.
+
+If only an adapter was trained, the model using it is covered. Removing the
+adapter file does not end coverage if the model retains all or a substantial
+part of the adapter's updates. Sharing the unchanged base weights alone does not
+extend coverage to the base model or to other models using it.
+
+3.5 Allocation of work and anti-evasion
+
+Determine whether steps form one plan from instructions, provenance, intended
+uses, delivery arrangements and actual data flows taken together. Assess jointly
+the steps you perform, direct, commission or coordinate with others. Existing
+conditions may not be avoided through agents, affiliates, contractors,
+intermediate datasets, repository changes, staged processing or restructuring.
+When arranging activities under this section or external provision on your
+behalf, pass on the applicable terms and ensure compliance for acts on your
+behalf. When knowingly transferring intermediate materials for the same plan,
+include this License and identify the relevant source. Common control, public
+hosting or general publication alone does not establish participation in one
+plan.
+
+3.6 Ordinary uses preserved
+
+Except where actually used as steps under Sections 3.2 through 3.4, ordinary
+development, refactoring, translation, independent creation, running software,
+use as a training tool or dependency, inference, retrieval-augmented generation,
+evaluation and ordinary use of outputs do not trigger model reciprocity. Use of
+ideas, facts, principles, methods or independently acquired knowledge alone does
+not trigger this section. Section 9 always applies.
+
+4. External provision
+
+You provide a Covered Model externally when you deliver a copy to a third party
+or enable a third party to submit inputs and obtain inference results from that
+model through a network, interface, application or intermediary. This applies
+whether paid or free, public or restricted, direct or through an agent, even for
+a single recipient. Delivering only a finished work you independently prepare
+without giving access to a model copy or interactive capability is not external
+provision.
+
+Delivering an adapter, weight delta or set of components counts as delivering a
+copy of a Covered Model if the components retain all or a substantial part of
+the parameters described in Section 3.4 and, together with an identifiable base
+model, reconstruct that covered version. This applies even if the components are
+delivered in stages or the base is obtained separately. Section 5 applies to the
+complete version so identified.
+
+Personal use and use within one legal entity by personnel acting solely for that
+entity are internal. Separate legal entities remain third parties even under
+common control. A contractor acting solely on your instructions and for your
+benefit to train, host, maintain or operate a model is treated as internal if it
+has no independent right to use or further provide the model. Service to
+external users through a contractor counts as provision by you to those users.
+
+Each third party to whom you provide a Covered Model externally is a "Recipient"
+of that version. This includes copy recipients and interactive users. Supplying
+materials solely to fulfill an existing duty under Section 5 to the same
+Recipient for the same version, including to remedy a failure, does not start or
+extend a period of external provision.
+
+5. Access to weights
+
+From the first external provision of a version, you must give each Recipient
+free access to the following materials without waiting for a request. Make the
+offer prominent with the copy, in the service interface or in the API
+documentation.
+
+(a) Complete runnable weights of the version actually provided, including
+necessary base weights, adapters and other parameters.
+
+(b) Architecture definitions, configuration, tokenizer or preprocessing files,
+necessary loading and inference code, and instructions needed to load, run and
+modify those weights.
+
+(c) The full English text of this License, applicable copyright notices and an
+identifier matching the materials to the version provided.
+
+An interface alone, a demo, deltas without necessary base weights, or a
+different smaller, distilled or quantized substitute does not suffice. If the
+actual version is quantized, only the materials for that version are required.
+No separate disclosure of training data, training logs, unpublished intermediate
+checkpoints or independent service infrastructure is required.
+
+You may deliver all materials directly to a Recipient without maintaining a
+download for that Recipient. Otherwise, provide a working download in commonly
+used formats. You may link to identical materials hosted by others but remain
+responsible for availability.
+
+If you use a download, keep it available throughout external provision of that
+version and for at least ninety days after you stop. Allow each Recipient at
+least ninety days to download from first receiving a copy or gaining interactive
+access to that version, whichever comes first. The latest applicable deadline
+governs, including any extension under Section 8.
+
+You owe these duties directly to each Recipient. Each Recipient may require you
+to complete delivery, restore access or otherwise remedy a failure under this
+section without waiting for a rights holder to act. Include a way to report
+delivery failures with the offer. Discontinuing a service or losing permissions
+under Section 8 does not discharge outstanding duties.
+
+6. Downstream freedoms
+
+By providing a Covered Model externally, you grant each Recipient a worldwide,
+nonexclusive, royalty-free license to possess, run, study, copy, modify, further
+train, distribute, sell and offer services with that model and the materials in
+Sections 5(a) and 5(b) for any purpose. This grant covers only the portions you
+have authority to license, lasts for the term of the relevant rights and is
+irrevocable except under Section 8.
+
+At each subsequent external provision of the model or any covered version of it,
+each new Recipient automatically receives this license directly from each
+upstream grantor for the portions that grantor licensed and that the version
+includes. The provider makes the same grant for its own additions and
+modifications to the extent of its authority.
+
+When you as a Recipient provide a Covered Model externally, Sections 4 through 7
+apply even if you never used the Work itself. You must pass these conditions on
+to your Recipients and fulfill Section 5 for them. An upstream grant alone does
+not make the grantor responsible for another provider's deliveries.
+
+Section 5(c) requires you to include the full license text, preserve applicable
+notices and identify the version you actually provide. The grant of freedoms
+above does not extend to those items as such.
+
+You must not use contracts, confidentiality duties, technical measures or other
+means to impede these freedoms, including developing competing products,
+training other models and redistributing weights. You may charge for hosting,
+computation, support and initial delivery of a copy and set reasonable service
+security and capacity rules, provided these do not restrict independent use of
+delivered materials or impede free access under Section 5. You may not charge a
+Recipient an additional fee or require renewal of a service to obtain those
+materials. You need not host public downloads for nonrecipients.
+
+7. Independent materials and conflicting rights
+
+Independent materials may retain their own licenses. You must ensure that each
+Recipient can lawfully obtain all materials required by Section 5, exercise the
+Section 6 freedoms over the model and the materials in Sections 5(a) and 5(b),
+and pass on the items in Section 5(c) as required.
+
+If third-party terms or other obligations prevent compliance, you may not rely
+on this License to provide that Covered Model externally. This License still
+permits internal use. You may obtain separate permissions. This License does not
+grant another party's rights or require a violation of applicable law.
+
+8. Termination and reinstatement
+
+A breach automatically terminates the corresponding permissions you received
+under this License from each affected rights holder. Obtaining another copy or
+grant under this License for the same material does not bypass that termination.
+Your breach does not terminate grants already received by compliant Recipients.
+
+You retain the limited permissions under this License necessary to fulfill
+outstanding Section 5 duties to existing Recipients, including copying and
+distributing the required materials. These permissions do not authorize new
+external provision or expand any third-party permission.
+
+To cure a breach, stop the violation and complete any outstanding deliveries.
+For missing or inaccessible materials, either deliver them directly in full or
+make a compliant download available and take reasonable steps to notify affected
+Recipients. If you use a download, give affected Recipients at least ninety days
+of access after both steps are complete. Any later original deadline still
+applies.
+
+Cure takes effect when these steps are complete, without waiting for the
+download period to expire. Any later failure to maintain required access is a
+new breach.
+
+For each affected rights holder, reinstatement is permanent upon cure if you
+cure within thirty days of receiving that holder's first notice of a breach
+concerning the same Work or Covered Model. Otherwise, permissions are
+provisionally reinstated upon cure and become permanent unless that holder
+expressly terminates them within sixty days of cure. Reinstatement remains
+subject to continued compliance and does not erase prior liability.
+
+9. Statutory rights and other terms
+
+This License does not limit fair use, statutory exceptions, independently
+obtained permissions or other rights exercisable without this License. By
+exercising rights for which you rely on this License, you accept the applicable
+conditions and undertake to fulfill the corresponding obligations. Merely
+receiving materials or using an inference service does not by itself constitute
+acceptance.
+
+If a severable provision is unenforceable, the remainder continues to the extent
+permitted by law.
+
+Anyone may copy and distribute this English text verbatim and apply it to their
+own work. Anyone may prepare and share clearly labeled translations for
+reference. Translations are not part of this License.
+
+10. Disclaimer
+
+To the fullest extent allowed by law, the Work, models and related materials are
+provided as is, without express or implied warranties, including
+merchantability, fitness for a particular purpose and noninfringement. Rights
+holders and contributors are not liable for losses arising from obtaining,
+using, modifying, distributing or being unable to use these materials, except
+where liability cannot lawfully be excluded or limited.
