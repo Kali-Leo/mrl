@@ -1,10 +1,14 @@
 # Model Reciprocity License (`MRL-1.0.0`)
 
+<img align="right" src="./.github/assets/mrl-logo.png" width="88" height="88" alt="MRL logo">
+
 [![License: MRL-1.0.0](https://img.shields.io/badge/License-MRL--1.0.0-blue.svg)](./LICENSE)
 
 **MRL combines MIT-style permissions for software with a reciprocity requirement for AI models.**
 
 We want developers to be free to train models on the code and documentation of free software projects. We want the people who use those models to be free to run, study, modify, and share them.
+
+[Read the license](./LICENSE) · [Release notes](https://github.com/Kali-Leo/mrl/releases/tag/v1.0.0) · [Join the discussion](https://github.com/Kali-Leo/mrl/discussions/1)
 
 ## The Ideas Behind MRL
 
